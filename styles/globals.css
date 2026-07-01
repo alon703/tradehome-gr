@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --navy: #1A3A5C;
+  --terra: #C4622D;
+  --gold: #D4A843;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: #F8F9FA;
+  color: #1A1A2E;
+}
+
+.btn-primary {
+  @apply bg-[#1A3A5C] text-white px-5 py-2.5 rounded-lg text-sm font-medium
+         hover:bg-[#0F2337] transition-colors inline-flex items-center gap-2;
+}
+
+.btn-secondary {
+  @apply border border-gray-300 text-gray-700 px-5 py-2.5 rounded-lg text-sm
+         hover:bg-gray-50 transition-colors inline-flex items-center gap-2;
+}
+
+.btn-terra {
+  @apply bg-[#C4622D] text-white px-5 py-2.5 rounded-lg text-sm font-medium
+         hover:bg-[#A0501F] transition-colors inline-flex items-center gap-2;
+}
+
+.card {
+  @apply bg-white border border-gray-200 rounded-xl p-5 mb-4;
+}
+
+.input-field {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-lg text-sm
+         focus:outline-none focus:ring-2 focus:ring-[#1A3A5C] focus:border-transparent
+         bg-white text-gray-800;
+}
+
+.badge-available  { @apply bg-green-50 text-green-700 text-xs font-medium px-2 py-0.5 rounded; }
+.badge-soon       { @apply bg-amber-50 text-amber-700 text-xs font-medium px-2 py-0.5 rounded; }
+.badge-new        { @apply bg-blue-50 text-blue-700 text-xs font-medium px-2 py-0.5 rounded; }
+.badge-review     { @apply bg-amber-50 text-amber-700 text-xs font-medium px-2 py-0.5 rounded; }
+.badge-approved   { @apply bg-green-50 text-green-700 text-xs font-medium px-2 py-0.5 rounded; }
+.badge-rejected   { @apply bg-red-50 text-red-700 text-xs font-medium px-2 py-0.5 rounded; }
+.badge-deal       { @apply bg-emerald-50 text-emerald-700 text-xs font-medium px-2 py-0.5 rounded; }
+.badge-premium    { @apply bg-purple-50 text-purple-700 text-xs font-medium px-2 py-0.5 rounded; }
